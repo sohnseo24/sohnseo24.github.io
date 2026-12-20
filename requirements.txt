@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+requests
+duckdb
+folium
+scikit-learn
+statsmodels
+openpyxl
+pyarrow
